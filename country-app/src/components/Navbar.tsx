@@ -13,7 +13,7 @@ const Navbar = ({ darkMode, toggleTheme }: NavbarProps) => {
       }`}
     >
     
-      <h1 className="text-3xl font-bold">Where in the World</h1>
+      <h1 className="text-3xl font-bold">Where in the World?</h1>
 
     
       <button
