@@ -1,0 +1,24 @@
+{
+  "name": "node-js",
+  "version": "1.0.0",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "lint": "echo 'Linting code...'",
+    "compile": "echo 'Compiling app...'",
+    "build": "npm run lint && npm run compile && npm run test",
+    "start": "concurrently \"node app.js\" \"node server.js\"",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "devDependencies": {
+    "concurrently": "^9.2.1"
+  },
+  "dependencies": {
+    "ajwa": "file:ajwa",
+    "ajwa-cli": "^1.0.3"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "ajwa",
+  "version": "1.0.0",
+  "description": "Ajwa package that auto-creates a project folder on install",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "postinstall": "node index.js"
+  },
+  "author": "Mujahid Ajwa <mujahidajwa1207@gmail.com>",
+  "license": "ISC"
+}

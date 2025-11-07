@@ -1,0 +1,3 @@
+The setTimeout() and setInterval() functions in JavaScript are both used for scheduling code execution after a delay, but they differ fundamentally in their execution pattern: 
+set
+3
